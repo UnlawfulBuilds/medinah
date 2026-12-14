@@ -3,3 +3,4 @@
 # Tanzil Quran Text Distribution Agreement
 #
 # This Quran text is provided under the terms of the Tanzil Project.
+# See https://tanzil.net/ for details.

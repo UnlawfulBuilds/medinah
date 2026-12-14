@@ -1,1 +1,1 @@
-Collection comparison data and reference provenance from open-hadith-data.
+Collection comparison data and reference provenance from the open-hadith-data project by samt-qa (CC BY 4.0).
