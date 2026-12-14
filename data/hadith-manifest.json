@@ -1,0 +1,14 @@
+{
+  "records": 70,
+  "byCollection": {
+    "bukhari": 22,
+    "muslim": 27,
+    "tirmidhi": 18,
+    "ibnhibban": 19
+  },
+  "gzipSha256": "4a7ea135a2622b408165f6b672299d512af6740dab01dbb75eb9165872808a25",
+  "jsonSha256": "6c649013908878dc842a33aae67aa1bf58ec4333025d0c9518776a49ec50e870",
+  "workbookSha256": "339d148eb7425b7f2d48dd7521a969e4aa4a35b5d35a7c4a1c1b67043b5ee218",
+  "sourceVersion": "1.25.0",
+  "selectionSha256": "625cbb11e38da3e54168fd3052580b4b422cf0d4797a5c8adcd5626fc2aee4cb"
+}
